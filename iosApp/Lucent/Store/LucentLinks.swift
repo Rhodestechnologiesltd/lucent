@@ -6,7 +6,7 @@ import Foundation
 /// contains `PLACEHOLDER`, a Release build stops with an error (see shared/build.gradle.kts), so a
 /// placeholder can never reach the App Store.
 enum LucentLinks {
-    static let privacy = URL(string: "https://PLACEHOLDER.invalid/lucent/privacy")!
+    static let privacy = URL(string: "https://lucent.rhodesemea.com/privacy/")!
     static let terms = URL(string: "https://PLACEHOLDER.invalid/lucent/terms")!
     static let supportEmail = "support@rhodes.mu"
 }
