@@ -10,7 +10,7 @@ import android.net.Uri
  * so a placeholder can never reach Google Play.
  */
 object LucentLinks {
-    val privacy: Uri = Uri.parse("https://PLACEHOLDER.invalid/lucent/privacy")
+    val privacy: Uri = Uri.parse("https://lucent.rhodesemea.com/privacy/")
     val terms: Uri = Uri.parse("https://PLACEHOLDER.invalid/lucent/terms")
     const val SUPPORT_EMAIL = "support@rhodes.mu"
 }
