@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Files Lucent shares on purpose: logs and exported copies. -->
+<paths>
+    <files-path name="logs" path="logs/" />
+    <cache-path name="share" path="share/" />
+</paths>

@@ -1,0 +1,434 @@
+{
+  "cameraAccessGranted" : true,
+  "cameras" : [
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : true,
+      "constituents" : [
+
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInUltraWideCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 2.200000047683716,
+      "focalLength35mm" : 13.61386136235365,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:5",
+      "isVirtual" : false,
+      "iso" : {
+        "max" : 3600,
+        "min" : 15
+      },
+      "kind" : "ultraWide",
+      "manualFocus" : true,
+      "maxPhotoHeight" : 6048,
+      "maxPhotoWidth" : 8064,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 20,
+      "name" : "Back Ultra Wide Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : true,
+      "constituents" : [
+
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInWideAngleCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.7799999713897705,
+      "focalLength35mm" : 23.803143251429205,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:0",
+      "isVirtual" : false,
+      "iso" : {
+        "max" : 12096,
+        "min" : 54
+      },
+      "kind" : "wide",
+      "manualFocus" : true,
+      "maxPhotoHeight" : 6048,
+      "maxPhotoWidth" : 8064,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 200,
+      "name" : "Back Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : true,
+      "constituents" : [
+
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInTelephotoCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 2.798828125,
+      "focalLength35mm" : 103.5795627914429,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:2",
+      "isVirtual" : false,
+      "iso" : {
+        "max" : 7680,
+        "min" : 15
+      },
+      "kind" : "telephoto",
+      "manualFocus" : true,
+      "maxPhotoHeight" : 6048,
+      "maxPhotoWidth" : 8064,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 1160,
+      "name" : "Back Telephoto Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : false,
+      "constituents" : [
+        "Back Camera",
+        "Back Telephoto Camera"
+      ],
+      "customExposure" : false,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInDualCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.7799999713897705,
+      "focalLength35mm" : 23.80314325142921,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:3",
+      "isVirtual" : true,
+      "iso" : {
+        "max" : 12096,
+        "min" : 54
+      },
+      "kind" : "virtual",
+      "lensSwitchingLockable" : true,
+      "manualFocus" : false,
+      "maxPhotoHeight" : 4284,
+      "maxPhotoWidth" : 5712,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 200,
+      "name" : "Back Dual Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+        4
+      ],
+      "whiteBalanceCustomGains" : false,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : false,
+      "constituents" : [
+        "Back Ultra Wide Camera",
+        "Back Camera"
+      ],
+      "customExposure" : false,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInDualWideCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.7799999713897705,
+      "focalLength35mm" : 13.61386136235365,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:6",
+      "isVirtual" : true,
+      "iso" : {
+        "max" : 12096,
+        "min" : 54
+      },
+      "kind" : "virtual",
+      "lensSwitchingLockable" : true,
+      "manualFocus" : false,
+      "maxPhotoHeight" : 4284,
+      "maxPhotoWidth" : 5712,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 20,
+      "name" : "Back Dual Wide Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+        2
+      ],
+      "whiteBalanceCustomGains" : false,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : false,
+      "constituents" : [
+        "Back Ultra Wide Camera",
+        "Back Camera",
+        "Back Telephoto Camera"
+      ],
+      "customExposure" : false,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInTripleCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.7799999713897705,
+      "focalLength35mm" : 13.61386136235365,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:7",
+      "isVirtual" : true,
+      "iso" : {
+        "max" : 12096,
+        "min" : 54
+      },
+      "kind" : "virtual",
+      "lensSwitchingLockable" : true,
+      "manualFocus" : false,
+      "maxPhotoHeight" : 4284,
+      "maxPhotoWidth" : 5712,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 20,
+      "name" : "Back Triple Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "back",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.4e-05
+      },
+      "switchOverZoomFactors" : [
+        2,
+        8
+      ],
+      "whiteBalanceCustomGains" : false,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : false,
+      "constituents" : [
+        "Front Camera"
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInTrueDepthCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.8994140625,
+      "focalLength35mm" : 23.30779441422132,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:4",
+      "isVirtual" : true,
+      "iso" : {
+        "max" : 1920,
+        "min" : 20
+      },
+      "kind" : "virtual",
+      "lensSwitchingLockable" : false,
+      "manualFocus" : true,
+      "maxPhotoHeight" : 3024,
+      "maxPhotoWidth" : 4032,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 200,
+      "name" : "Front TrueDepth Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "front",
+      "shutterSeconds" : {
+        "max" : 0.3333333333333333,
+        "min" : 1.9e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : true,
+      "constituents" : [
+
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInUltraWideCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.8994140625,
+      "focalLength35mm" : 16.96583921679409,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:8",
+      "isVirtual" : false,
+      "iso" : {
+        "max" : 1920,
+        "min" : 20
+      },
+      "kind" : "front",
+      "manualFocus" : true,
+      "maxPhotoHeight" : 4896,
+      "maxPhotoWidth" : 4896,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 200,
+      "name" : "Front Ultra Wide Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "front",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.9e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 306,
+        "min" : 1
+      }
+    },
+    {
+      "appleProRaw" : true,
+      "autoFocus" : true,
+      "bayerRaw" : true,
+      "constituents" : [
+
+      ],
+      "customExposure" : true,
+      "deviceType" : "AVCaptureDeviceTypeBuiltInWideAngleCamera",
+      "exposureBiasEv" : {
+        "max" : 8,
+        "min" : -8
+      },
+      "fNumber" : 1.8994140625,
+      "focalLength35mm" : 23.30779441422132,
+      "id" : "com.apple.avfoundation.avcapturedevice.built-in_video:1",
+      "isVirtual" : false,
+      "iso" : {
+        "max" : 1920,
+        "min" : 20
+      },
+      "kind" : "front",
+      "manualFocus" : true,
+      "maxPhotoHeight" : 3024,
+      "maxPhotoWidth" : 4032,
+      "maxWhiteBalanceGain" : 4,
+      "minFocusDistanceMm" : 200,
+      "name" : "Front Camera",
+      "photoCodecs" : [
+        "JPEG",
+        "HEIF"
+      ],
+      "position" : "front",
+      "shutterSeconds" : {
+        "max" : 1,
+        "min" : 1.9e-05
+      },
+      "switchOverZoomFactors" : [
+
+      ],
+      "whiteBalanceCustomGains" : true,
+      "zoom" : {
+        "max" : 189,
+        "min" : 1
+      }
+    }
+  ],
+  "coreVersion" : "0.2.0-m1",
+  "generatedAt" : "2026-12-10T11:39:36Z",
+  "model" : "iPhone18,1",
+  "multiCamSupported" : true,
+  "osVersion" : "27.2.1",
+  "supportsCaptureControls" : true
+}

@@ -1,0 +1,23 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# IDEs
+.idea/
+*.iml
+.DS_Store
+
+# Xcode (the project is generated from iosApp/project.yml)
+iosApp/Lucent.xcodeproj/
+iosApp/Lucent/Info.plist
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Signing material never goes in the repository
+*.jks
+*.keystore
+*.p12
+*.mobileprovision

@@ -1,0 +1,90 @@
+{
+  "identifier": "44425B1F",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "59.99",
+      "familyShareable": false,
+      "internalID": "69EC2CB6",
+      "localizations": [
+        {
+          "description": "Every Pro feature, one payment.",
+          "displayName": "Lucent Pro Lifetime",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "mu.rhodes.lucent.pro.lifetime",
+      "referenceName": "Lucent Pro Lifetime",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "570E3548",
+      "localizations": [],
+      "name": "Lucent Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "19.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "A5403E7E",
+          "introductoryOffer": {
+            "internalID": "F81F1365",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Every Pro feature, billed yearly.",
+              "displayName": "Lucent Pro (1 Year)",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "mu.rhodes.lucent.pro.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Lucent Pro Yearly",
+          "subscriptionGroupID": "570E3548",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "025B15C1",
+          "introductoryOffer": {
+            "internalID": "005EAA06",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Every Pro feature, billed monthly.",
+              "displayName": "Lucent Pro (1 Month)",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "mu.rhodes.lucent.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Lucent Pro Monthly",
+          "subscriptionGroupID": "570E3548",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

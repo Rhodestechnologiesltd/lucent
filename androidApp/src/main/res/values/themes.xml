@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, edge to edge; Compose draws everything else. -->
+    <style name="Theme.Lucent" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/lucent_surround</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    </style>
+    <color name="lucent_surround">#1C1D1F</color>
+</resources>
