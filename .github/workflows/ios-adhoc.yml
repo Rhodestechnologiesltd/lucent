@@ -22,12 +22,10 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v4
-      - uses: android-actions/setup-android@v3
       - name: Prepare tools and Xcode project
         run: |
           python3 -c "from pathlib import Path; p=Path('gradlew'); p.write_bytes(p.read_bytes().replace(b'\r\n', b'\n'))"
           chmod +x gradlew
-          sdkmanager "platforms;android-37"
           brew install xcodegen
           cd iosApp && xcodegen generate
       - name: Install signing credentials
