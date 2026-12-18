@@ -23,6 +23,10 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v4
+      - name: Prepare Gradle wrapper
+        run: |
+          python3 -c "from pathlib import Path; p=Path('gradlew'); p.write_bytes(p.read_bytes().replace(b'\r\n', b'\n'))"
+          chmod +x gradlew
       - name: Shared tests and Android debug build
         run: ./gradlew :shared:jvmTest :androidApp:assembleDebug --stacktrace
 
@@ -36,6 +40,10 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v4
+      - name: Prepare Gradle wrapper
+        run: |
+          python3 -c "from pathlib import Path; p=Path('gradlew'); p.write_bytes(p.read_bytes().replace(b'\r\n', b'\n'))"
+          chmod +x gradlew
       - name: Shared tests on the iOS simulator
         run: ./gradlew :shared:iosSimulatorArm64Test --stacktrace
       - name: Generate Xcode project
@@ -49,4 +57,5 @@ jobs:
             -scheme Lucent \
             -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
+            ARCHS=arm64 \
             CODE_SIGNING_ALLOWED=NO

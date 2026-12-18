@@ -34,6 +34,11 @@ targets:
         UIStatusBarStyle: UIStatusBarStyleLightContent
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+        # Portrait-only on iPad is accepted by the App Store only for full-screen apps
+        # (no Split View / Slide Over); without this the upload is rejected as an invalid bundle.
+        UIRequiresFullScreen: true
         # Declared now so M2 can request it; nothing asks for it yet.
         NSCameraUsageDescription: Lucent uses the camera to take photos and record videos. They stay on your device.
         NSMicrophoneUsageDescription: Lucent records sound with your videos. Audio stays on your device.
@@ -47,7 +52,7 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         DEVELOPMENT_TEAM: "7DZ9X34C28"
         CODE_SIGN_STYLE: Automatic
-        TARGETED_DEVICE_FAMILY: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
         FRAMEWORK_SEARCH_PATHS: "$(inherited) $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
         OTHER_LDFLAGS: "$(inherited) -framework Shared"
     preBuildScripts:

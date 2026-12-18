@@ -140,6 +140,7 @@ class CameraViewModel(app: Application) : AndroidViewModel(app) {
      *  the panel off with the sliders button, or leaves the camera. */
     fun closeProPanelWhenIdle() { proControls = false }
 
+    @JvmName("updateFullScreen")
     fun setFullScreen(on: Boolean) { fullScreen = on; prefs.edit().putBoolean("fullscreen", on).apply() }
 
     fun toggleProControls() {
@@ -320,6 +321,7 @@ class CameraViewModel(app: Application) : AndroidViewModel(app) {
         target?.let { select(it) }
     }
 
+    @JvmName("updateMode")
     fun setMode(newMode: CaptureMode) {
         if (newMode == mode || isRecordingBusy || switching || capturing) return
         mode = newMode
@@ -576,12 +578,14 @@ class CameraViewModel(app: Application) : AndroidViewModel(app) {
         if (on) level.start() else level.stop()
     }
 
+    @JvmName("updatePeaking")
     fun setPeaking(on: Boolean) {
         if (on && !requirePro(PaywallReason.MANUAL_CONTROLS)) return
         peaking = on; if (on) falseColor = false
         engine.overlayKind = currentOverlay()
     }
 
+    @JvmName("updateFalseColor")
     fun setFalseColor(on: Boolean) {
         if (on && !requirePro(PaywallReason.MANUAL_CONTROLS)) return
         falseColor = on; if (on) peaking = false
@@ -698,6 +702,7 @@ class CameraViewModel(app: Application) : AndroidViewModel(app) {
         if (phase == RecordingPhase.RECORDING || phase == RecordingPhase.STARTING) engine.stopRecording()
     }
 
+    @JvmName("updateMicMuted")
     fun setMicMuted(muted: Boolean) {
         if (!hasMicrophone) return
         micMuted = muted
