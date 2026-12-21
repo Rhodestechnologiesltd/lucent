@@ -6,7 +6,7 @@ import Foundation
 /// contains `placeholder`, a Release build stops with an error (see shared/build.gradle.kts), so a
 /// placeholder can never reach the App Store.
 enum LucentLinks {
-    static let privacy = URL(string: "https://lucent.rhodesemea.com/privacy/")!
+    static let privacy = URL(string: "https://lensora.rhodesemea.com/privacy/")!
     /// Apple's Standard EULA until Lucent's own terms page is published (then link it here and in
     /// App Store Connect › App Information › License Agreement).
     static let terms = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
