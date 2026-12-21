@@ -163,7 +163,7 @@ fun PaywallScreen(reason: PaywallReason, onClose: () -> Unit) {
                     }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
-                    Link("Terms of Use") { context.startActivity(Intent(Intent.ACTION_VIEW, LucentLinks.terms)) }
+                    Link("Google Play Terms") { context.startActivity(Intent(Intent.ACTION_VIEW, LucentLinks.terms)) }
                     Link("Privacy Policy") { context.startActivity(Intent(Intent.ACTION_VIEW, LucentLinks.privacy)) }
                 }
             }

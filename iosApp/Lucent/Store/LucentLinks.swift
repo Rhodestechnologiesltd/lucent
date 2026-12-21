@@ -3,7 +3,7 @@ import Foundation
 /// Lucent's published pages, shown on the paywall (Apple requires both links there).
 ///
 /// Set both to the pages Rhodes Technologies Ltd publishes before a release. While either still
-/// contains `PLACEHOLDER`, a Release build stops with an error (see shared/build.gradle.kts), so a
+/// contains `placeholder`, a Release build stops with an error (see shared/build.gradle.kts), so a
 /// placeholder can never reach the App Store.
 enum LucentLinks {
     static let privacy = URL(string: "https://lucent.rhodesemea.com/privacy/")!

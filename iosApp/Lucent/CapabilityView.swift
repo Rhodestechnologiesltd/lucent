@@ -36,7 +36,7 @@ struct CapabilityView: View {
     private var header: some View {
         HStack(alignment: .firstTextBaseline) {
             VStack(alignment: .leading, spacing: 6) {
-                Text("LUCENT")
+                Text("LENSORA")
                     .font(.system(size: 28, weight: .semibold))
                     .tracking(6)
                     .foregroundStyle(Palette.ink)

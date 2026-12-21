@@ -443,7 +443,7 @@ struct CameraScreen: View {
     }
 
     private var statusLine: String {
-        guard let lens = model.selectedLens else { return "LUCENT" }
+        guard let lens = model.selectedLens else { return "LENSORA" }
         var parts = [model.focusLabel, model.exposureLabel, lens.name.uppercased()]
         if let focal = lens.focalLength35mm { parts.append("\(Int(focal.rounded())) mm") }
         parts.append("f/\(Fmt.trim(lens.fNumber, 2))")

@@ -39,7 +39,7 @@ object CubeParser {
             when {
                 keyword == "TITLE" -> title = rest.trim('"')
                 keyword == "LUT_1D_SIZE" ->
-                    throw CubeLutException("This is a 1D LUT. Lucent needs a 3D LUT (LUT_3D_SIZE).")
+                    throw CubeLutException("This is a 1D LUT. Lensora needs a 3D LUT (LUT_3D_SIZE).")
                 keyword == "LUT_3D_SIZE" -> {
                     val value = rest.toIntOrNull()
                         ?: throw CubeLutException("LUT_3D_SIZE is not a number (line ${lineIndex + 1}).")
