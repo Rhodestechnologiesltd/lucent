@@ -147,7 +147,7 @@ fun CameraScreen(
         }
 
         when (vm.status) {
-            CameraStatus.NEEDS_PERMISSION -> CenterNote("Lucent needs the camera. Allow it in Settings › Apps › Lucent › Permissions.")
+            CameraStatus.NEEDS_PERMISSION -> CenterNote("Lensora needs the camera. Allow it in Settings › Apps › Lensora › Permissions.")
             CameraStatus.FAILED -> CenterNote(vm.message ?: "The camera could not start.")
             else -> Unit
         }
@@ -198,7 +198,7 @@ private fun TopBar(vm: CameraViewModel, onMenu: (Sheet) -> Unit, onPaywall: (Pay
                     HorizontalDivider()
                     DropdownMenuItem(text = { Text("Camera info and logs") }, onClick = { menu = false; onMenu(Sheet.INFO) })
                     DropdownMenuItem(
-                        text = { Text(if (vm.isPro) "Lucent Pro · Active" else "Lucent Pro · Remove watermark") },
+                        text = { Text(if (vm.isPro) "Lensora Pro · Active" else "Lensora Pro · Remove watermark") },
                         onClick = { menu = false; onPaywall(if (vm.isPro) PaywallReason.SETTINGS else PaywallReason.WATERMARK) },
                     )
                 }

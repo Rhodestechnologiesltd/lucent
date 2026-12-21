@@ -94,7 +94,7 @@ fun PaywallScreen(reason: PaywallReason, onClose: () -> Unit) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(headline(reason), fontSize = 32.sp, fontWeight = FontWeight.Bold, color = Palette.ink)
                 Text(
-                    if (state.isPro) "Lucent Pro is active on this Google account. Thank you."
+                    if (state.isPro) "Lensora Pro is active on this Google account. Thank you."
                     else state.advertisedTrialDays?.let { "Every tool for serious photos and video. Try it free for $it days." }
                         ?: "Every tool for serious photos and video.",
                     color = Palette.quiet, fontSize = 16.sp,
@@ -110,7 +110,7 @@ fun PaywallScreen(reason: PaywallReason, onClose: () -> Unit) {
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Palette.deck).padding(12.dp)) {
                 Text("Free version", color = Palette.ink, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
                 Text(
-                    "The full camera with scenes, suggestions, looks and the editor. JPEG photos and SDR video, with a “Shot on Lucent” mark across the middle.",
+                    "The full camera with scenes, suggestions, looks and the editor. JPEG photos and SDR video, with a “Shot on Lensora” mark across the middle.",
                     color = Palette.quiet, fontSize = 13.sp,
                 )
             }
@@ -183,7 +183,7 @@ fun PaywallScreen(reason: PaywallReason, onClose: () -> Unit) {
 }
 
 private fun headline(reason: PaywallReason) = when (reason) {
-    PaywallReason.ONBOARDING, PaywallReason.SETTINGS -> "Lucent Pro"
+    PaywallReason.ONBOARDING, PaywallReason.SETTINGS -> "Lensora Pro"
     PaywallReason.MANUAL_CONTROLS -> "Manual controls are Pro"
     PaywallReason.RAW -> "RAW is Pro"
     PaywallReason.HDR_VIDEO -> "HDR video is Pro"

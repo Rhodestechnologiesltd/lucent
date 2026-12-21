@@ -16,7 +16,7 @@ import app.lucent.android.media.MediaSaver
 import java.io.File
 
 /**
- * The free version's "SHOT ON LUCENT" mark: the Lucent symbol and words, white at 92% with a
+ * The free version's "SHOT ON LENSORA" mark: the Lucent symbol and words, white at 92% with a
  * faint shadow, centred along the picture's diagonal, at 60% strength. Lucent Pro saves without it.
  */
 object WatermarkRenderer {
@@ -31,7 +31,7 @@ object WatermarkRenderer {
             letterSpacing = 0.16f
             setShadowLayer(h * 0.08f, 0f, h * 0.02f, Color.argb(90, 0, 0, 0))
         }
-        val text = "SHOT ON LUCENT"
+        val text = "SHOT ON LENSORA"
         val textWidth = textPaint.measureText(text)
         val pad = (h * 0.15f)
         val gap = h * 0.3f

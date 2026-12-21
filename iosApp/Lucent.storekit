@@ -9,12 +9,12 @@
       "localizations": [
         {
           "description": "Every Pro feature, one payment.",
-          "displayName": "Lucent Pro Lifetime",
+          "displayName": "Lensora Pro Lifetime",
           "locale": "en_US"
         }
       ],
       "productID": "mu.rhodes.lucent.pro.lifetime",
-      "referenceName": "Lucent Pro Lifetime",
+      "referenceName": "Lensora Pro Lifetime",
       "type": "NonConsumable"
     }
   ],
@@ -28,7 +28,7 @@
     {
       "id": "570E3548",
       "localizations": [],
-      "name": "Lucent Pro",
+      "name": "Lensora Pro",
       "subscriptions": [
         {
           "adHocOffers": [],
@@ -45,13 +45,13 @@
           "localizations": [
             {
               "description": "Every Pro feature, billed yearly.",
-              "displayName": "Lucent Pro (1 Year)",
+              "displayName": "Lensora Pro (1 Year)",
               "locale": "en_US"
             }
           ],
           "productID": "mu.rhodes.lucent.pro.yearly",
           "recurringSubscriptionPeriod": "P1Y",
-          "referenceName": "Lucent Pro Yearly",
+          "referenceName": "Lensora Pro Yearly",
           "subscriptionGroupID": "570E3548",
           "type": "RecurringSubscription"
         },
@@ -70,13 +70,13 @@
           "localizations": [
             {
               "description": "Every Pro feature, billed monthly.",
-              "displayName": "Lucent Pro (1 Month)",
+              "displayName": "Lensora Pro (1 Month)",
               "locale": "en_US"
             }
           ],
           "productID": "mu.rhodes.lucent.pro.monthly",
           "recurringSubscriptionPeriod": "P1M",
-          "referenceName": "Lucent Pro Monthly",
+          "referenceName": "Lensora Pro Monthly",
           "subscriptionGroupID": "570E3548",
           "type": "RecurringSubscription"
         }

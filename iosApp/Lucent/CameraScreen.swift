@@ -341,7 +341,7 @@ struct CameraScreen: View {
             Button {
                 paywall = store.isPro ? .settings : .watermark
             } label: {
-                Label(store.isPro ? "Lucent Pro · Active" : "Lucent Pro · Remove watermark", systemImage: "sparkles")
+                Label(store.isPro ? "Lensora Pro · Active" : "Lensora Pro · Remove watermark", systemImage: "sparkles")
             }
             Divider()
             Button {
@@ -785,7 +785,7 @@ struct CameraScreen: View {
         case .denied:
             OverlayMessage(
                 title: "Camera access is off",
-                detail: "Lucent needs the camera to take photos. Images stay on your device.",
+                detail: "Lensora needs the camera to take photos. Images stay on your device.",
                 actionTitle: "Open Settings"
             ) {
                 if let url = URL(string: UIApplication.openSettingsURLString) {

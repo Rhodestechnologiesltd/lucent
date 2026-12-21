@@ -208,7 +208,7 @@ object VideoPresets {
         frameRates = listOf(60, 50, 30), stabilization = listOf("standard", "off"),
         shutterAngle = 180.0, maxIso = 3200.0, exposureBiasEv = null, faceDrivenExposure = false,
         guidance = "60 fps for smooth fast action and the option to slow it down later, with a 180° " +
-            "shutter (1/120 s). A very fast shutter would look stuttery in video, so Lucent does not use one.",
+            "shutter (1/120 s). A very fast shutter would look stuttery in video, so Lensora does not use one.",
     )
     val handheld = VideoPreset(
         presetId = "video.handheld", name = "Handheld",
@@ -222,7 +222,7 @@ object VideoPresets {
         frameRates = listOf(24, 25, 30), stabilization = listOf("standard", "off"),
         shutterAngle = 180.0, maxIso = 3200.0, exposureBiasEv = null, faceDrivenExposure = false,
         guidance = "Lower frame rate so each frame can be exposed longer (1/48 s at 24 fps), ISO up to 3200. " +
-            "If it is still too dark the badge says so; Lucent never drops below the frame rate you see.",
+            "If it is still too dark the badge says so; Lensora never drops below the frame rate you see.",
     )
     val backlit = VideoPreset(
         presetId = "video.backlit", name = "Backlit",

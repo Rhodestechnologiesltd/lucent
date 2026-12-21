@@ -62,11 +62,11 @@ enum AppLog {
         let bundle = Bundle.main
         let version = bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
         let build = bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?"
-        info("──────── Lucent \(version) (\(build)) started ────────")
+        info("──────── Lensora \(version) (\(build)) started ────────")
         info("Device: \(DeviceName.marketingName) [\(DeviceName.identifier)], iOS \(UIDevice.current.systemVersion)")
         info("Free storage: \(freeStorageDescription()), low power mode: \(ProcessInfo.processInfo.isLowPowerModeEnabled ? "on" : "off"), thermal: \(thermalDescription())")
         if endedUnexpectedly {
-            warning("The previous session ended while Lucent was open (a crash, or iOS closed the app). See any crash entries above or in the crash reports.", .crash)
+            warning("The previous session ended while Lensora was open (a crash, or iOS closed the app). See any crash entries above or in the crash reports.", .crash)
         }
         store.markActive(true)
     }

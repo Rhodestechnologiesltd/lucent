@@ -130,7 +130,7 @@ enum CameraError: LocalizedError {
         case .cannotAddInput: return "The camera could not be connected."
         case .cannotAddOutput: return "Photo capture could not be set up."
         case .noPhotoData: return "The photo came back empty."
-        case .photosAccessDenied: return "Lucent may not add photos to your library. Allow it in Settings > Privacy & Security > Photos."
+        case .photosAccessDenied: return "Lensora may not add photos to your library. Allow it in Settings > Privacy & Security > Photos."
         case .captureTimedOut: return "The camera did not deliver the photo. Try again, or switch the format back to HEIF."
         case .cannotRecord: return "Video recording could not be set up on this lens."
         }
@@ -663,7 +663,7 @@ final class CameraService: NSObject, @unchecked Sendable {
         return [
             item(.quickTimeMetadataMake, "Apple"),
             item(.quickTimeMetadataModel, DeviceName.marketingName),
-            item(.quickTimeMetadataSoftware, "Lucent \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? LucentCore.shared.version)"),
+            item(.quickTimeMetadataSoftware, "Lensora \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? LucentCore.shared.version)"),
         ]
     }
 
@@ -1235,7 +1235,7 @@ final class CameraService: NSObject, @unchecked Sendable {
 
     private static func describe(_ reason: AVCaptureSession.InterruptionReason?) -> String {
         switch reason {
-        case .videoDeviceNotAvailableInBackground: return "Lucent is in the background."
+        case .videoDeviceNotAvailableInBackground: return "Lensora is in the background."
         case .videoDeviceInUseByAnotherClient: return "Another app is using the camera."
         case .audioDeviceInUseByAnotherClient: return "Another app is using the microphone."
         case .videoDeviceNotAvailableWithMultipleForegroundApps: return "The camera is unavailable while another app is on screen."

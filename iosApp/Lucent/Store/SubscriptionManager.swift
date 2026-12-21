@@ -116,7 +116,7 @@ final class SubscriptionManager {
         activePlan = plan
         isPro = plan != nil
         UserDefaults.standard.set(isPro, forKey: Self.cacheKey)
-        if wasPro != isPro { AppLog.info("Lucent Pro \(isPro ? "active (\(plan?.rawValue ?? ""))" : "not active")", .ui) }
+        if wasPro != isPro { AppLog.info("Lensora Pro \(isPro ? "active (\(plan?.rawValue ?? ""))" : "not active")", .ui) }
         await updateTrialEligibility()
     }
 

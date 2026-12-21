@@ -69,7 +69,7 @@ object CubeParser {
                     target[count + 2] = rgb[2]
                     count += 3
                 }
-                // Other keywords (vendor extensions) carry nothing Lucent needs.
+                // Other keywords (vendor extensions) carry nothing Lensora needs.
                 else -> Unit
             }
         }

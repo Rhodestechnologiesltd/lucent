@@ -26,7 +26,7 @@ struct DiagnosticsView: View {
                     }
                     Button("Clear logs", role: .destructive) { confirmClear = true }
                 } footer: {
-                    Text("Logs stay on this iPhone and are deleted after 14 days. They record what Lucent did (settings, recordings, errors, crashes), never photos, video, sound or location. Share them only with people you trust to read them. Detailed logging adds every setting change; turn it on while chasing a problem.")
+                    Text("Logs stay on this iPhone and are deleted after 14 days. They record what Lensora did (settings, recordings, errors, crashes), never photos, video, sound or location. Share them only with people you trust to read them. Detailed logging adds every setting change; turn it on while chasing a problem.")
                 }
 
                 Section("Files") {
@@ -63,7 +63,7 @@ struct DiagnosticsView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) { Button("Done") { dismiss() } }
             }
-            .confirmationDialog("Delete all Lucent logs and crash reports?", isPresented: $confirmClear,
+            .confirmationDialog("Delete all Lensora logs and crash reports?", isPresented: $confirmClear,
                                 titleVisibility: .visible) {
                 Button("Delete logs", role: .destructive) {
                     LogStore.shared.removeAll()

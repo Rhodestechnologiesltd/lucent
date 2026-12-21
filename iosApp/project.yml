@@ -26,7 +26,7 @@ targets:
     info:
       path: Lucent/Info.plist
       properties:
-        CFBundleDisplayName: Lucent
+        CFBundleDisplayName: Lensora
         ITSAppUsesNonExemptEncryption: false
         CFBundleVersion: "1"
         CFBundleShortVersionString: "1.0.0"
@@ -40,10 +40,10 @@ targets:
         # (no Split View / Slide Over); without this the upload is rejected as an invalid bundle.
         UIRequiresFullScreen: true
         # Declared now so M2 can request it; nothing asks for it yet.
-        NSCameraUsageDescription: Lucent uses the camera to take photos and record videos. They stay on your device.
-        NSMicrophoneUsageDescription: Lucent records sound with your videos. Audio stays on your device.
-        NSPhotoLibraryAddUsageDescription: Lucent saves the photos and videos you take to your library.
-        NSPhotoLibraryUsageDescription: Lucent shows, edits and deletes the photos and videos it took, when you open them in Lucent. Nothing leaves your iPhone.
+        NSCameraUsageDescription: Lensora uses the camera to take photos and record videos. They stay on your device.
+        NSMicrophoneUsageDescription: Lensora records sound with your videos. Audio stays on your device.
+        NSPhotoLibraryAddUsageDescription: Lensora saves the photos and videos you take to your library.
+        NSPhotoLibraryUsageDescription: Lensora shows, edits and deletes the photos and videos it took, when you open them in Lensora. Nothing leaves your iPhone.
     settings:
       base:
         # Change both to your own before running on a phone:

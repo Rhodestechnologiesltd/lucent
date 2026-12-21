@@ -45,13 +45,13 @@ private func crashSignalHandler(_ code: Int32) {
     if crashDescriptor >= 0 {
         let message: StaticString
         switch code {
-        case SIGABRT: message = "*** Lucent crashed: SIGABRT (abort, often a failed check or exception)\n"
-        case SIGSEGV: message = "*** Lucent crashed: SIGSEGV (bad memory access)\n"
-        case SIGBUS: message = "*** Lucent crashed: SIGBUS (bad memory alignment)\n"
-        case SIGILL: message = "*** Lucent crashed: SIGILL (illegal instruction)\n"
-        case SIGTRAP: message = "*** Lucent crashed: SIGTRAP (Swift runtime error, e.g. force unwrap or index out of range)\n"
-        case SIGFPE: message = "*** Lucent crashed: SIGFPE (arithmetic error)\n"
-        default: message = "*** Lucent crashed: fatal signal\n"
+        case SIGABRT: message = "*** Lensora crashed: SIGABRT (abort, often a failed check or exception)\n"
+        case SIGSEGV: message = "*** Lensora crashed: SIGSEGV (bad memory access)\n"
+        case SIGBUS: message = "*** Lensora crashed: SIGBUS (bad memory alignment)\n"
+        case SIGILL: message = "*** Lensora crashed: SIGILL (illegal instruction)\n"
+        case SIGTRAP: message = "*** Lensora crashed: SIGTRAP (Swift runtime error, e.g. force unwrap or index out of range)\n"
+        case SIGFPE: message = "*** Lensora crashed: SIGFPE (arithmetic error)\n"
+        default: message = "*** Lensora crashed: fatal signal\n"
         }
         _ = write(crashDescriptor, message.utf8Start, message.utf8CodeUnitCount)
     }

@@ -29,7 +29,7 @@ object AppLog {
         val version = runCatching {
             context.packageManager.getPackageInfo(context.packageName, 0).versionName
         }.getOrNull() ?: "?"
-        info("Session started · Lucent $version · ${Build.MANUFACTURER} ${Build.MODEL} · Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})", Category.APP)
+        info("Session started · Lensora $version · ${Build.MANUFACTURER} ${Build.MODEL} · Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})", Category.APP)
         installCrashHandler()
     }
 
@@ -41,7 +41,7 @@ object AppLog {
     fun error(message: String, category: Category = Category.APP) = write("ERROR", message, category)
 
     private fun write(level: String, message: String, category: Category) {
-        Log.println(if (level == "ERROR") Log.ERROR else if (level == "WARN") Log.WARN else Log.INFO, "Lucent", "[$category] $message")
+        Log.println(if (level == "ERROR") Log.ERROR else if (level == "WARN") Log.WARN else Log.INFO, "Lensora", "[$category] $message")
         val target = file ?: return
         val line = "${stamp.format(Date())} $level [${category.name.lowercase()}] $message\n"
         writer.execute { runCatching { target.appendText(line) } }

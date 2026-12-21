@@ -190,7 +190,7 @@ object BillingManager : PurchasesUpdatedListener {
         val lifetime = active.any { LIFETIME_ID in it.products }
         val subscribed = active.any { SUBSCRIPTION_ID in it.products }
         val isPro = lifetime || subscribed
-        if (isPro != state.value.isPro) AppLog.info("Lucent Pro ${if (isPro) "active" else "not active"}", AppLog.Category.BILLING)
+        if (isPro != state.value.isPro) AppLog.info("Lensora Pro ${if (isPro) "active" else "not active"}", AppLog.Category.BILLING)
         context?.getSharedPreferences(PREFS, Context.MODE_PRIVATE)?.edit()?.putBoolean(CACHED_PRO, isPro)?.apply()
         mutableState.update { it.copy(isPro = isPro, lifetime = lifetime, subscribed = subscribed) }
     }
@@ -222,7 +222,7 @@ object BillingManager : PurchasesUpdatedListener {
             BillingClient.BillingResponseCode.OK -> {
                 val list = purchases.orEmpty()
                 if (list.any { it.purchaseState == Purchase.PurchaseState.PENDING }) {
-                    mutableState.update { it.copy(note = "Waiting for approval. Lucent Pro unlocks as soon as the payment is approved.") }
+                    mutableState.update { it.copy(note = "Waiting for approval. Lensora Pro unlocks as soon as the payment is approved.") }
                 }
                 refresh { pro -> onPurchaseFinished(pro) }
             }

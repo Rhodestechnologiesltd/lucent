@@ -161,7 +161,7 @@ private fun InfoSheet(vm: CameraViewModel) {
         "RAW (DNG)" to if (c?.rawSupported == true) "Yes" else "Not offered to other apps",
         "HDR video" to if (c?.hdrSupported == true) "Yes (10-bit HLG)" else "No",
         "Frame rates" to (c?.frameRates?.joinToString(", ") ?: "—"),
-        "Lucent Pro" to if (vm.isPro) "Active" else "Free version",
+        "Lensora Pro" to if (vm.isPro) "Active" else "Free version",
     )
     lines.forEach { (k, v) ->
         Row(Modifier.fillMaxWidth()) {
@@ -170,12 +170,12 @@ private fun InfoSheet(vm: CameraViewModel) {
         }
     }
     Spacer(Modifier.height(8.dp))
-    Text("Lucent keeps a log on this phone to help fix problems. Share it only if you want to.", fontSize = 12.sp, color = Palette.quiet)
+    Text("Lensora keeps a log on this phone to help fix problems. Share it only if you want to.", fontSize = 12.sp, color = Palette.quiet)
     Pill("Share logs", Modifier.clickable {
         val latest = AppLog.folder(context).listFiles()?.maxByOrNull { it.lastModified() } ?: return@clickable
         val uri = FileProvider.getUriForFile(context, context.packageName + ".files", latest)
         val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_STREAM, uri)
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-        context.startActivity(Intent.createChooser(send, "Share Lucent log"))
+        context.startActivity(Intent.createChooser(send, "Share Lensora log"))
     }, color = Palette.onPlate, background = Palette.plate)
 }

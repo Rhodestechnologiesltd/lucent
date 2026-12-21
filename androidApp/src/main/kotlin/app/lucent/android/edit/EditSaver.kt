@@ -34,7 +34,7 @@ object EditSaver {
         val file = File(File(context.cacheDir, "edit").apply { mkdirs() }, "edited.jpg")
         file.outputStream().use { edited.compress(Bitmap.CompressFormat.JPEG, 95, it) }
         context.contentResolver.openInputStream(base)?.use { input ->
-            MediaSaver.copyExif(ExifInterface(input), file, edited.width, edited.height, "Lucent (edited)")
+            MediaSaver.copyExif(ExifInterface(input), file, edited.width, edited.height, "Lensora (edited)")
         }
         val target = if (shot.originalUri == null) {
             MediaSaver.savePhoto(context, file, "image/jpeg", MediaSaver.newName("LUCENT_EDIT") + ".jpg") ?: return null

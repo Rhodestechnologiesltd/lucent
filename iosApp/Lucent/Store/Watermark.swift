@@ -5,7 +5,7 @@ import ImageIO
 import QuartzCore
 import UniformTypeIdentifiers
 
-/// The free version's "SHOT ON LUCENT" mark, drawn into photos and videos before they are
+/// The free version's "SHOT ON LENSORA" mark, drawn into photos and videos before they are
 /// saved, so it is part of the picture in Photos. Lucent Pro saves without it.
 ///
 /// Size and place: centred on the picture as it is viewed, along its diagonal (rising from
@@ -49,7 +49,7 @@ enum Watermark {
 
     // MARK: - The mark
 
-    /// The lockup as an image: the Lucent symbol and "SHOT ON LUCENT", white, on transparent.
+    /// The lockup as an image: the Lucent symbol and "SHOT ON LENSORA", white, on transparent.
     static func markImage(height: CGFloat, opacity: CGFloat = 1) -> CGImage? {
         let h = max(height, 12)
         let fontSize = h * 0.5
@@ -61,7 +61,7 @@ enum Watermark {
             NSAttributedString.Key(kCTForegroundColorAttributeName as String): white,
             NSAttributedString.Key(kCTKernAttributeName as String): fontSize * 0.16,
         ]
-        let line = CTLineCreateWithAttributedString(NSAttributedString(string: "SHOT ON LUCENT", attributes: attributes))
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: "SHOT ON LENSORA", attributes: attributes))
         var ascent: CGFloat = 0, descent: CGFloat = 0, leading: CGFloat = 0
         let textWidth = CGFloat(CTLineGetTypographicBounds(line, &ascent, &descent, &leading))
 

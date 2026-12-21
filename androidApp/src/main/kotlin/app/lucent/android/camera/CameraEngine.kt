@@ -140,7 +140,7 @@ class CameraEngine(private val context: Context) {
 
     private val main = ContextCompat.getMainExecutor(context)
     private val analysisExecutor = Executors.newSingleThreadExecutor()
-    private val effectThread = HandlerThread("Lucent mark").apply { start() }
+    private val effectThread = HandlerThread("Lensora mark").apply { start() }
 
     @Volatile var overlayKind = OverlayKind.NONE
     @Volatile var front = false

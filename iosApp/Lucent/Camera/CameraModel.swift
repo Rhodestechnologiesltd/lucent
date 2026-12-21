@@ -742,7 +742,7 @@ final class CameraModel {
         message = nil
         // Never record silence by surprise: say so before the recording starts.
         if !hasMicrophone {
-            message = "Recording without sound: allow the microphone in Settings › Lucent."
+            message = "Recording without sound: allow the microphone in Settings › Lensora."
         } else if micMuted {
             message = "Microphone is off for this recording. Tap the mic to record sound."
         }
@@ -774,7 +774,7 @@ final class CameraModel {
         guard !isPro else { return file }
         // Already marked (a rescued clip whose save failed): never mark twice.
         if file.lastPathComponent.contains("-marked-") { return file }
-        message = "Adding the Lucent watermark…"
+        message = "Adding the Lensora watermark…"
         do {
             let marked = try await Watermark.stamp(videoAt: file)
             try? FileManager.default.removeItem(at: file)
@@ -854,7 +854,7 @@ final class CameraModel {
             // The watermark was interrupted (Lucent went to the background). The recording stays
             // in the recovery folder and is finished, never saved unmarked, at the next launch.
             advance(.saved)
-            message = "Video kept. Lucent finishes saving it the next time you open it."
+            message = "Video kept. Lensora finishes saving it the next time you open it."
             return
         }
         // Photos copies the clip when Lucent keeps one for playback; with little space left that
@@ -879,7 +879,7 @@ final class CameraModel {
             if kept == lastClip { lastClip = nil }
             Self.rescue(kept)
             advance(.failed)
-            message = "The video could not be saved to Photos yet (\(error.localizedDescription)). It is kept and Lucent tries again next time it opens."
+            message = "The video could not be saved to Photos yet (\(error.localizedDescription)). It is kept and Lensora tries again next time it opens."
         }
         updateStorageEstimate()
     }

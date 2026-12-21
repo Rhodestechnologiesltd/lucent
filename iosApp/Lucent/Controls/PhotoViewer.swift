@@ -180,7 +180,7 @@ struct PhotoViewer: View {
 
             if !SubscriptionManager.shared.isPro && note == nil {
                 // Said before sharing or saving, so nobody is surprised by the mark.
-                Text("Free version: saved with the Lucent mark. Lucent Pro removes it from new shots.")
+                Text("Free version: saved with the Lensora mark. Lensora Pro removes it from new shots.")
                     .font(.caption)
                     .foregroundStyle(Palette.quiet)
                     .multilineTextAlignment(.center)
@@ -199,7 +199,7 @@ struct PhotoViewer: View {
                         } else {
                             note = fullAccess
                                 ? "This photo is no longer in your library."
-                                : "Allow full Photos access in Settings › Lucent to edit."
+                                : "Allow full Photos access in Settings › Lensora to edit."
                         }
                     } label: {
                         Text("Edit")

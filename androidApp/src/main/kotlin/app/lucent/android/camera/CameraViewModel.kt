@@ -669,7 +669,7 @@ class CameraViewModel(app: Application) : AndroidViewModel(app) {
         recordedSeconds = 0.0
         // Never record silence by surprise: say so before the recording starts.
         message = when {
-            !hasMicrophone -> "Recording without sound: allow the microphone in Settings › Apps › Lucent."
+            !hasMicrophone -> "Recording without sound: allow the microphone in Settings › Apps › Lensora."
             micMuted -> "Microphone is off for this recording. Tap the mic to record sound."
             else -> null
         }

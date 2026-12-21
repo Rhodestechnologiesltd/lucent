@@ -26,7 +26,7 @@ struct SessionGalleryView: View {
                     ForEach(library.past) { session in
                         section(session, isCurrent: false)
                     }
-                    Text("Previews only: every photo and video is saved in Photos. Lucent keeps the last \(SessionLibrary.keepSessions) sessions here, on this iPhone only.")
+                    Text("Previews only: every photo and video is saved in Photos. Lensora keeps the last \(SessionLibrary.keepSessions) sessions here, on this iPhone only.")
                         .font(.footnote)
                         .foregroundStyle(Palette.quiet)
                         .padding(.horizontal, 16)
@@ -49,7 +49,7 @@ struct SessionGalleryView: View {
             .confirmationDialog("Remove all session previews?", isPresented: $confirmClear, titleVisibility: .visible) {
                 Button("Remove previews", role: .destructive) { library.clearAll() }
             } message: {
-                Text("Only Lucent's previews are removed. Your photos and videos stay in Photos.")
+                Text("Only Lensora's previews are removed. Your photos and videos stay in Photos.")
             }
         }
         .preferredColorScheme(.dark)

@@ -128,7 +128,7 @@ fun SessionsScreen(vm: CameraViewModel, onOpen: (List<ViewerItem>, Int) -> Unit,
                 }
             }
             item(span = { GridItemSpan(maxLineSpan) }) {
-                Text("Previews only: every photo and video is in your gallery (DCIM/Lucent). Lucent keeps the last ${SessionLibrary.KEEP} sessions here, on this phone only.",
+                Text("Previews only: every photo and video is in your gallery (DCIM/Lensora). Lensora keeps the last ${SessionLibrary.KEEP} sessions here, on this phone only.",
                     color = Palette.quiet, fontSize = 12.sp, modifier = Modifier.padding(16.dp))
             }
         }
@@ -137,7 +137,7 @@ fun SessionsScreen(vm: CameraViewModel, onOpen: (List<ViewerItem>, Int) -> Unit,
         AlertDialog(
             onDismissRequest = { confirmClear = false },
             title = { Text("Remove all session previews?") },
-            text = { Text("Only Lucent's previews are removed. Your photos and videos stay in the gallery.") },
+            text = { Text("Only Lensora's previews are removed. Your photos and videos stay in the gallery.") },
             confirmButton = { TextButton(onClick = { vm.sessions.clearAll(); confirmClear = false }) { Text("Remove previews") } },
             dismissButton = { TextButton(onClick = { confirmClear = false }) { Text("Cancel") } },
         )
@@ -235,7 +235,7 @@ fun ViewerScreen(
                 Spacer(Modifier.weight(1f))
                 if (!vm.isPro) {
                     // Said before sharing, so nobody is surprised by the mark.
-                    Text("Free version: saved with the Lucent mark. Lucent Pro removes it from new shots.",
+                    Text("Free version: saved with the Lensora mark. Lensora Pro removes it from new shots.",
                         color = Palette.quiet, fontSize = 12.sp, textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp))
                 }

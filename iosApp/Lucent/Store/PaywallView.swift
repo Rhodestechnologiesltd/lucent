@@ -10,7 +10,7 @@ struct PaywallView: View {
 
         var headline: String {
             switch self {
-            case .onboarding, .settings: return "Lucent Pro"
+            case .onboarding, .settings: return "Lensora Pro"
             case .manualControls: return "Manual controls are Pro"
             case .rawFormats: return "RAW and ProRAW are Pro"
             case .prores: return "ProRes is Pro"
@@ -88,7 +88,7 @@ struct PaywallView: View {
                 .font(.system(.largeTitle, weight: .bold))
                 .foregroundStyle(Palette.ink)
             Text(store.isPro
-                 ? "Lucent Pro is active on this Apple Account. Thank you."
+                 ? "Lensora Pro is active on this Apple Account. Thank you."
                  : store.advertisedTrialDays.map { "Every tool for serious photos and video. Try it free for \($0) days." }
                     ?? "Every tool for serious photos and video.")
                 .font(.body)
@@ -126,7 +126,7 @@ struct PaywallView: View {
             Text("Free version")
                 .font(.system(.footnote, weight: .semibold))
                 .foregroundStyle(Palette.ink)
-            Text("The full camera with scenes, suggestions, looks and the editor. HEIF photos and HEVC video, with a “Shot on Lucent” mark across the middle.")
+            Text("The full camera with scenes, suggestions, looks and the editor. HEIF photos and HEVC video, with a “Shot on Lensora” mark across the middle.")
                 .font(.footnote)
                 .foregroundStyle(Palette.quiet)
         }
@@ -274,7 +274,7 @@ struct PaywallView: View {
         case .purchased:
             close()
         case .pending:
-            note = "Waiting for approval. Lucent Pro unlocks as soon as the purchase is approved."
+            note = "Waiting for approval. Lensora Pro unlocks as soon as the purchase is approved."
         case .cancelled:
             break
         case .failed(let reason):
@@ -290,7 +290,7 @@ struct PaywallView: View {
         if restored {
             close()
         } else {
-            note = "No Lucent Pro purchase was found for this Apple Account."
+            note = "No Lensora Pro purchase was found for this Apple Account."
         }
     }
 

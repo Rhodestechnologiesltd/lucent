@@ -75,7 +75,7 @@ object MediaSaver {
     )
 
     /** Copies EXIF from [from] to the JPEG [to]; the picture in [to] is already upright. */
-    fun copyExif(from: ExifInterface, to: File, width: Int, height: Int, software: String = "Lucent") {
+    fun copyExif(from: ExifInterface, to: File, width: Int, height: Int, software: String = "Lensora") {
         runCatching {
             val target = ExifInterface(to.absolutePath)
             for (tag in exifTags) from.getAttribute(tag)?.let { target.setAttribute(tag, it) }

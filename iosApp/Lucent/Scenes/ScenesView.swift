@@ -175,7 +175,7 @@ struct SceneEditorView: View {
                         }
                     }
                 } footer: {
-                    Text("Lucent holds this shutter speed and adjusts ISO from the light meter about ten times a second. Neither iOS nor Android offers shutter priority directly.")
+                    Text("Lensora holds this shutter speed and adjusts ISO from the light meter about ten times a second. Neither iOS nor Android offers shutter priority directly.")
                 }
 
                 Section {
@@ -197,7 +197,7 @@ struct SceneEditorView: View {
                 if onReset != nil || (onDelete != nil && !isNew) {
                     Section {
                         if let onReset {
-                            Button("Reset to Lucent's defaults") {
+                            Button("Reset to Lensora's defaults") {
                                 onReset()
                                 dismiss()
                             }

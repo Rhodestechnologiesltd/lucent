@@ -74,10 +74,10 @@ struct VideoSettingsView: View {
                             Text("HDR (HLG) records 10-bit video with brighter highlights. It looks its best on HDR screens; on others it is shown toned down.").font(.footnote)
                         }
                         if draft.range == .log {
-                            Text("Apple Log keeps the widest range for colour grading and looks flat until graded, in the viewfinder too. It is recorded with ProRes, so Lucent's look preview is off; apply a Log-to-Rec. 709 LUT when editing (Apple publishes one for Apple Log).").font(.footnote)
+                            Text("Apple Log keeps the widest range for colour grading and looks flat until graded, in the viewfinder too. It is recorded with ProRes, so Lensora's look preview is off; apply a Log-to-Rec. 709 LUT when editing (Apple publishes one for Apple Log).").font(.footnote)
                         }
                         if draft.codec == .prores {
-                            Text("ProRes files are very large (about 6 GB per minute in 4K). While ProRes is selected, peaking, histogram, false colour and look preview are off: iOS cannot run them alongside a ProRes recording. Some combinations, such as 4K 60 fps, may need recording to an external drive, which Lucent does not support yet; iOS then reports the problem when recording starts.").font(.footnote)
+                            Text("ProRes files are very large (about 6 GB per minute in 4K). While ProRes is selected, peaking, histogram, false colour and look preview are off: iOS cannot run them alongside a ProRes recording. Some combinations, such as 4K 60 fps, may need recording to an external drive, which Lensora does not support yet; iOS then reports the problem when recording starts.").font(.footnote)
                         }
                     }
                 }
